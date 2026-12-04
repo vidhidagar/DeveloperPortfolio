@@ -2,30 +2,31 @@
 MINGW64_NT-10.0-26200 LAPTOP-RPSA3IU1 3.6.10-710e5275.x86_64 2026-07-28 09:32 UTC x86_64 Msys
 
 === ls -la ===
-total 38
-drwxr-xr-x 1 0026 197121   0 Dec  4 19:44 ./
-drwxr-xr-x 1 0026 197121   0 Dec  4 19:46 ../
-drwxr-xr-x 1 0026 197121   0 Dec  4 18:27 .git/
--rw-r--r-- 1 0026 197121  34 Dec  4 19:46 .gitignore
-drwxr-xr-x 1 0026 197121   0 Dec  4 18:17 API/
-drwxr-xr-x 1 0026 197121   0 Dec  4 19:45 Linux/
-drwxr-xr-x 1 0026 197121   0 Dec  4 18:15 Portfolio/
--rw-r--r-- 1 0026 197121 616 Dec  4 18:17 README.md
-drwxr-xr-x 1 0026 197121   0 Dec  4 18:01 Screenshots/
-drwxr-xr-x 1 0026 197121   0 Dec  4 19:45 ShellScripts/
+total 46
+drwxr-xr-x 1 0026 197121    0 Dec  4 20:04 ./
+drwxr-xr-x 1 0026 197121    0 Dec  4 19:47 ../
+drwxr-xr-x 1 0026 197121    0 Dec  4 20:07 .git/
+-rw-r--r-- 1 0026 197121   38 Dec  4 19:57 .gitignore
+drwxr-xr-x 1 0026 197121    0 Dec  4 19:57 API/
+drwxr-xr-x 1 0026 197121    0 Dec  4 19:57 Linux/
+drwxr-xr-x 1 0026 197121    0 Dec  4 19:49 Portfolio/
+-rw-r--r-- 1 0026 197121  616 Dec  4 19:57 README.md
+drwxr-xr-x 1 0026 197121    0 Dec  4 18:01 Screenshots/
+drwxr-xr-x 1 0026 197121    0 Dec  4 19:57 ShellScripts/
+-rw-r--r-- 1 0026 197121 3336 Dec  4 20:04 index.html
 
-=== ps aux | head -n 10 ===
+=== ps aux | head -10 ===
       PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
      2111    2110    2111      10620  pty1      197609 18:01:07 /usr/bin/bash
      2385    2384    2385      24252  pty3      197609 18:07:12 /usr/bin/bash
      2250    2249    2250      23964  pty2      197609 18:04:55 /usr/bin/bash
+     3004    2752    3003      22184  pty4      197609 20:08:54 /usr/bin/bash
       893     892     893      28544  pty0      197609   Dec  2 /usr/bin/bash
      2382    2250    2382        144  pty2      197609 18:07:10 /mingw64/bin/git
-     2782    2752    2782      41572  pty4      197609 19:46:49 /usr/bin/ps
-     2783    2752    2782      36696  pty4      197609 19:46:49 /usr/bin/bash
      2751       1    2751      16696  ?         197609 19:46:20 /usr/bin/mintty
+     3003    2752    3003      24176  pty4      197609 20:08:54 /usr/bin/ps
      2752    2751    2752      42756  pty4      197609 19:46:20 /usr/bin/bash
 
 === df -h ===
 Filesystem            Size  Used Avail Use% Mounted on
-C:/Program Files/Git  476G  128G  349G  27% /
+C:/Program Files/Git  476G  128G  348G  27% /
