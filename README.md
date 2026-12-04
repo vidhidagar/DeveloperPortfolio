@@ -1,12 +1,15 @@
-# Beginner Developer Ecosystem Portfolio
+# DeveloperPortfolio — Vidhi Dagar
 
-**Student:** Vidhi Dagar  
-**Programme:** B.Sc. (Hons.) Data Science, K.R. Mangalam University, Gurugram  
-**Specialisation Track:** Track B — Data Science & AI / ML
+- **Name:** Vidhi Dagar
+- **Program:** B.Sc. (Hons.) Data Science
+- **University:** K.R. Mangalam University, Gurugram
+- **GitHub Profile:** https://github.com/vidhidagar
+- **Repository:** https://github.com/vidhidagar/DeveloperPortfolio
+- **Live Portfolio (GitHub Pages):** https://vidhidagar.github.io/DeveloperPortfolio/
 
-## Repository Structure
-- `Linux/` — System profile and Linux command outputs (Q1 — CO1)
-- `ShellScripts/` — Bash automation scripts (Q2 — CO2)
-- `API/` — API response JSON and Python script (Q3 — CO3)
-- `Portfolio/` — Resume, learning roadmap, progress tracker, portfolio assets, and LinkedIn screenshot (Q4 — CO4)
-- `Screenshots/` — Supporting screenshots for all sections
+## Structure
+- `Linux/system_profile.md` & `Linux/commands_output.txt`
+- `ShellScripts/sysinfo.sh`, `ShellScripts/sysinfo_output.txt` & `ShellScripts/backup.sh`
+- `API/github_profile.json`, `API/sample_posts.json` & `API/api_summary.md`
+- `Portfolio/learning_roadmap.md` & `Portfolio/resume.pdf`
+- `index.html`
