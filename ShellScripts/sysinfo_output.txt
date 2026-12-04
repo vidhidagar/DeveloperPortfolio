@@ -1,0 +1,11 @@
+==========================================
+Name : Vidhi Dagar | User: 0026
+Date : Fri Dec  4 19:47:12 IST 2026
+Dir  : /c/Users/0026/DeveloperPortfolio
+==========================================
+Top Processes:
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     2111    2110    2111      10620  pty1      197609 18:01:07 /usr/bin/bash
+     2385    2384    2385      24252  pty3      197609 18:07:12 /usr/bin/bash
+     2808    2752    2808      32388  pty4      197609 19:47:12 /usr/bin/bash
+     2812    2808    2808      20356  pty4      197609 19:47:13 /usr/bin/ps

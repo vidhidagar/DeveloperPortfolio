@@ -1,0 +1,19 @@
+=== OS & KERNEL ===
+MINGW64_NT-10.0-26200 LAPTOP-RPSA3IU1 3.6.10-710e5275.x86_64 2026-07-28 09:32 UTC x86_64 Msys
+
+=== USER & DATE ===
+0026
+Fri Dec  4 18:26:43 IST 2026
+
+=== DIRECTORY & DISK ===
+/c/Users/0026/DeveloperPortfolio
+total 29
+drwxr-xr-x 1 0026 197121   0 Dec  4 18:17 ./
+drwxr-xr-x 1 0026 197121   0 Dec  4 18:01 ../
+drwxr-xr-x 1 0026 197121   0 Dec  4 18:18 .git/
+drwxr-xr-x 1 0026 197121   0 Dec  4 18:17 API/
+drwxr-xr-x 1 0026 197121   0 Dec  4 18:26 Linux/
+drwxr-xr-x 1 0026 197121   0 Dec  4 18:15 Portfolio/
+-rw-r--r-- 1 0026 197121 616 Dec  4 18:17 README.md
+drwxr-xr-x 1 0026 197121   0 Dec  4 18:01 Screenshots/
+drwxr-xr-x 1 0026 197121   0 Dec  4 18:17 ShellScripts/
