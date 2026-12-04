@@ -1,9 +1,14 @@
 # REST API Summary
 
-## Endpoints Tested
-- `https://api.github.com/users/vidhidagar` — Fetches public GitHub profile details in JSON.
-- `https://jsonplaceholder.typicode.com/posts` — Fetches sample JSON post records (100 items).
+## What is a REST API?
+A REST (Representational State Transfer) API is a web service interface that allows client applications to request and exchange data with a server over HTTP using standard methods like GET, POST, PUT, and DELETE. Responses are typically returned in lightweight structured formats such as JSON. Because REST APIs are stateless, each request contains all necessary information for the server to process it independently.
 
-## Key Concepts
-- **200 OK:** Request succeeded and JSON payload was returned.
-- **404 Not Found:** Requested resource or username/endpoint does not exist.
+## HTTP Status Codes Observed
+- **200 (OK):** Indicates that the HTTP request succeeded and the server returned the requested JSON payload (`https://api.github.com/users/vidhidagar` and `https://jsonplaceholder.typicode.com/posts`).
+- **404 (Not Found):** Indicates that the requested resource or endpoint does not exist on the server.
+
+## JSON Extraction Breakdown
+- `name` / `login`: Extracts the GitHub account display name and username (`vidhidagar`).
+- `public_repos`: Extracts the total count of public repositories.
+- `followers`: Extracts the current follower count.
+- `created_at`: Extracts the account creation timestamp.
